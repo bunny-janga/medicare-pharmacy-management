@@ -1,0 +1,405 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin Pharmacist",
+      "email": "admin@pharmacy.com",
+      "password": "admin123"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "1",
+      "name": "Paracetamol 650mg",
+      "manufacturer": "GSK Pharmaceuticals",
+      "category": "Pain Relief",
+      "budget": "Low",
+      "dosageForm": "Tablet",
+      "strength": "650 mg",
+      "prescriptionRequired": false,
+      "expiryDate": "2027-10-15",
+      "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80",
+      "description": "Effective antipyretic and analgesic used for fever reduction and mild-to-moderate pain relief.",
+      "rating": 4.8,
+      "price": 32,
+      "stock": 150,
+      "currency": "INR",
+      "features": [
+        "Fast Fever Relief",
+        "Gentle on Stomach",
+        "Strip of 15 Tablets",
+        "OTC Safe"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Amoxicillin 500mg",
+      "manufacturer": "Cipla Ltd",
+      "category": "Antibiotics",
+      "budget": "Medium",
+      "dosageForm": "Capsule",
+      "strength": "500 mg",
+      "prescriptionRequired": true,
+      "expiryDate": "2027-06-20",
+      "image": "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=600&q=80",
+      "description": "Broad-spectrum penicillin antibiotic used to treat bacterial infections of the respiratory tract, ear, and skin.",
+      "rating": 4.6,
+      "price": 145,
+      "stock": 60,
+      "currency": "INR",
+      "features": [
+        "Broad-Spectrum Action",
+        "Prescription Mandatory",
+        "Box of 10 Capsules",
+        "WHO-GMP Certified"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Cetirizine 10mg",
+      "manufacturer": "Dr. Reddy's",
+      "category": "Allergy",
+      "budget": "Low",
+      "dosageForm": "Tablet",
+      "strength": "10 mg",
+      "prescriptionRequired": false,
+      "expiryDate": "2028-01-12",
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=600&q=80",
+      "description": "Second-generation antihistamine for rapid relief from sneezing, runny nose, itchy eyes, and skin hives.",
+      "rating": 4.7,
+      "price": 25,
+      "stock": 200,
+      "currency": "INR",
+      "features": [
+        "24-Hour Allergy Relief",
+        "Low Drowsiness Formula",
+        "Strip of 10 Tablets",
+        "Fast Absorption"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Insulin Glargine 100IU",
+      "manufacturer": "Sanofi India",
+      "category": "Diabetes",
+      "budget": "High",
+      "dosageForm": "Injection Pen",
+      "strength": "100 IU/ml",
+      "prescriptionRequired": true,
+      "expiryDate": "2027-04-30",
+      "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=600&q=80",
+      "description": "Long-acting basal insulin analog providing steady 24-hour blood glucose control for Type 1 and Type 2 diabetes.",
+      "rating": 4.9,
+      "price": 1250,
+      "stock": 25,
+      "currency": "INR",
+      "features": [
+        "24-Hour Basal Control",
+        "Cold-Chain Stored",
+        "Pre-filled Disposable Pen",
+        "Prescription Mandatory"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Vitamin D3 60K",
+      "manufacturer": "Sun Pharma",
+      "category": "Supplements",
+      "budget": "Medium",
+      "dosageForm": "Softgel",
+      "strength": "60000 IU",
+      "prescriptionRequired": false,
+      "expiryDate": "2028-03-10",
+      "image": "https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=600&q=80",
+      "description": "Cholecalciferol supplement supporting bone strength, calcium absorption, and immune system health.",
+      "rating": 4.5,
+      "price": 180,
+      "stock": 95,
+      "currency": "INR",
+      "features": [
+        "Weekly Dosage",
+        "Bone & Immune Support",
+        "Strip of 4 Softgels",
+        "High Bioavailability"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Azithromycin 500mg",
+      "manufacturer": "Lupin Ltd",
+      "category": "Antibiotics",
+      "budget": "Medium",
+      "dosageForm": "Tablet",
+      "strength": "500 mg",
+      "prescriptionRequired": true,
+      "expiryDate": "2027-09-18",
+      "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80",
+      "description": "Macrolide antibiotic prescribed for throat, sinus, and mild-to-moderate bacterial chest infections.",
+      "rating": 4.7,
+      "price": 118,
+      "stock": 45,
+      "currency": "INR",
+      "features": [
+        "3-Day Course Pack",
+        "Once-Daily Dosing",
+        "Prescription Mandatory",
+        "Film-Coated Tablets"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Ibuprofen 400mg",
+      "manufacturer": "Abbott India",
+      "category": "Pain Relief",
+      "budget": "Low",
+      "dosageForm": "Tablet",
+      "strength": "400 mg",
+      "prescriptionRequired": false,
+      "expiryDate": "2028-02-14",
+      "image": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?auto=format&fit=crop&w=600&q=80",
+      "description": "Non-steroidal anti-inflammatory drug (NSAID) for muscle aches, dental pain, joint stiffness, and inflammation.",
+      "rating": 4.6,
+      "price": 42,
+      "stock": 180,
+      "currency": "INR",
+      "features": [
+        "Anti-Inflammatory Action",
+        "Strip of 15 Tablets",
+        "Fast Pain Relief",
+        "OTC Available"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Metformin 500mg SR",
+      "manufacturer": "USV Pvt Ltd",
+      "category": "Diabetes",
+      "budget": "Low",
+      "dosageForm": "Sustained-Release Tablet",
+      "strength": "500 mg",
+      "prescriptionRequired": true,
+      "expiryDate": "2027-11-30",
+      "image": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=600&q=80",
+      "description": "First-line oral antihyperglycemic medication for managing blood sugar levels in Type 2 diabetes mellitus.",
+      "rating": 4.8,
+      "price": 68,
+      "stock": 120,
+      "currency": "INR",
+      "features": [
+        "Sustained Release Formula",
+        "Strip of 20 Tablets",
+        "Prescription Mandatory",
+        "Daily Glucose Control"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Montelukast + Levocetirizine",
+      "manufacturer": "Cipla Ltd",
+      "category": "Allergy",
+      "budget": "Medium",
+      "dosageForm": "Tablet",
+      "strength": "10 mg / 5 mg",
+      "prescriptionRequired": true,
+      "expiryDate": "2027-08-25",
+      "image": "https://images.unsplash.com/photo-1583947215259-38e30be8751f?auto=format&fit=crop&w=600&q=80",
+      "description": "Dual-action combination tablet for allergic rhinitis, seasonal asthma symptoms, and nasal congestion.",
+      "rating": 4.8,
+      "price": 165,
+      "stock": 12,
+      "currency": "INR",
+      "features": [
+        "Dual Anti-Allergic Action",
+        "Nighttime Relief",
+        "Strip of 10 Tablets",
+        "Low Stock Alert"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Omega-3 Fish Oil 1000mg",
+      "manufacturer": "Himalaya Wellness",
+      "category": "Supplements",
+      "budget": "High",
+      "dosageForm": "Softgel",
+      "strength": "1000 mg",
+      "prescriptionRequired": false,
+      "expiryDate": "2028-05-01",
+      "image": "https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?auto=format&fit=crop&w=600&q=80",
+      "description": "Purified marine lipid supplement rich in EPA and DHA for cardiovascular, joint, and cognitive wellness.",
+      "rating": 4.6,
+      "price": 540,
+      "stock": 75,
+      "currency": "INR",
+      "features": [
+        "High EPA & DHA",
+        "Bottle of 60 Softgels",
+        "Mercury-Free Purified",
+        "OTC Wellness"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Atorvastatin 20mg",
+      "manufacturer": "Pfizer India",
+      "category": "Cardiac Care",
+      "budget": "Medium",
+      "dosageForm": "Tablet",
+      "strength": "20 mg",
+      "prescriptionRequired": true,
+      "expiryDate": "2027-12-15",
+      "image": "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=600&q=80",
+      "description": "Statin lipid-lowering medication used to reduce LDL cholesterol and triglycerides for cardiovascular protection.",
+      "rating": 4.8,
+      "price": 210,
+      "stock": 85,
+      "currency": "INR",
+      "features": [
+        "Cholesterol Control",
+        "Once-Daily Evening Dose",
+        "Strip of 15 Tablets",
+        "Prescription Mandatory"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Pantoprazole 40mg",
+      "manufacturer": "Alkem Laboratories",
+      "category": "Gastro Care",
+      "budget": "Low",
+      "dosageForm": "Enteric-Coated Tablet",
+      "strength": "40 mg",
+      "prescriptionRequired": false,
+      "expiryDate": "2028-04-20",
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=600&q=80",
+      "description": "Proton pump inhibitor (PPI) providing 24-hour relief from acid reflux, GERD, gastritis, and heartburn.",
+      "rating": 4.7,
+      "price": 88,
+      "stock": 140,
+      "currency": "INR",
+      "features": [
+        "24-Hour Acidity Relief",
+        "Before-Breakfast Dose",
+        "Strip of 15 Tablets",
+        "Gastro-Protective"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Telmisartan 40mg",
+      "manufacturer": "Glenmark Pharma",
+      "category": "Cardiac Care",
+      "budget": "Medium",
+      "dosageForm": "Tablet",
+      "strength": "40 mg",
+      "prescriptionRequired": true,
+      "expiryDate": "2027-07-10",
+      "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80",
+      "description": "Angiotensin II receptor blocker (ARB) for smooth 24-hour hypertension and blood pressure management.",
+      "rating": 4.7,
+      "price": 175,
+      "stock": 18,
+      "currency": "INR",
+      "features": [
+        "24-Hour BP Control",
+        "Kidney Protective",
+        "Strip of 15 Tablets",
+        "Low Stock Alert"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Diclofenac Gel 30g",
+      "manufacturer": "Novartis India",
+      "category": "Pain Relief",
+      "budget": "Low",
+      "dosageForm": "Topical Gel",
+      "strength": "1.16% w/w",
+      "prescriptionRequired": false,
+      "expiryDate": "2028-06-01",
+      "image": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?auto=format&fit=crop&w=600&q=80",
+      "description": "Fast-absorbing topical analgesic gel for targeted relief from sprains, lower back pain, and sports injuries.",
+      "rating": 4.6,
+      "price": 95,
+      "stock": 110,
+      "currency": "INR",
+      "features": [
+        "Non-Greasy Formula",
+        "Targeted Joint Relief",
+        "30g Laminated Tube",
+        "OTC Topical"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "ORS Electrolyte Powder",
+      "manufacturer": "FDC Ltd",
+      "category": "Gastro Care",
+      "budget": "Low",
+      "dosageForm": "Oral Sachet",
+      "strength": "21.8 g",
+      "prescriptionRequired": false,
+      "expiryDate": "2028-09-30",
+      "image": "https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=600&q=80",
+      "description": "WHO-recommended oral rehydration salts formula to restore essential fluids and electrolytes rapidly.",
+      "rating": 4.9,
+      "price": 22,
+      "stock": 250,
+      "currency": "INR",
+      "features": [
+        "WHO Formula",
+        "Instant Rehydration",
+        "Orange Flavor Sachet",
+        "Safe for All Ages"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Multivitamin + Zinc Complex",
+      "manufacturer": "HealthKart",
+      "category": "Supplements",
+      "budget": "Medium",
+      "dosageForm": "Tablet",
+      "strength": "25 Vital Nutrients",
+      "prescriptionRequired": false,
+      "expiryDate": "2028-08-15",
+      "image": "https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?auto=format&fit=crop&w=600&q=80",
+      "description": "Daily antioxidant, B-complex, and zinc supplement formulated to boost energy metabolism and immunity.",
+      "rating": 4.5,
+      "price": 320,
+      "stock": 65,
+      "currency": "INR",
+      "features": [
+        "Daily Energy & Immunity",
+        "Bottle of 60 Tablets",
+        "Chelated Zinc & Iron",
+        "OTC Daily Wellness"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "101",
+      "customerName": "Ramesh Kumar",
+      "phone": "9876543210",
+      "address": "MVP Colony, Visakhapatnam",
+      "paymentMethod": "UPI / QR",
+      "items": [
+        {
+          "id": "1",
+          "name": "Paracetamol 650mg",
+          "quantity": 2,
+          "price": 32
+        },
+        {
+          "id": "3",
+          "name": "Cetirizine 10mg",
+          "quantity": 1,
+          "price": 25
+        }
+      ],
+      "totalAmount": 133,
+      "orderedAt": "10/12/2026, 10:30:00 AM"
+    }
+  ]
+}
